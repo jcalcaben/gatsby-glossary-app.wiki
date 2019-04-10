@@ -31,9 +31,13 @@ tags: Inventory
 related-terms: source
 read-more: [Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
 ---
-Management of your product inventory including quantities and configurations for displaying messages, quantity amounts, backorders, etc. 
+Management of your product inventory including quantities and 
+configurations for displaying messages, quantity amounts, backorders, etc. 
 
-For Magento Open Source and Commerce 2.3.x, Inventory Management includes features for merchants storing and shipping from a single location or multiple source locations (warehouses, brick-and-mortar stores, drop shippers, distribution centers).
+For Magento Open Source and Commerce 2.3.x, Inventory Management 
+includes features for merchants storing and shipping from a single 
+location or multiple source locations (warehouses, brick-and-mortar 
+stores, drop shippers, distribution centers).
 ```
 
 ## Tag Reference
